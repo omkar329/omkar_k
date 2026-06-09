@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Omkar Kaunsalye | AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Omkar Balaji Kaunsalye - AI/ML Engineer & Developer. Projects, skills, education, and contact information.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Omkar Kaunsalye Portfolio">
+  <meta property="og:description" content="Portfolio of Omkar Balaji Kaunsalye - AI/ML Engineer & Developer.">
+  <meta property="og:type" content="website">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Background Canvas for AI/Neural Network Nodes -->
+  <canvas id="neural-canvas"></canvas>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header class="navbar" role="banner">
+    <div class="logo">
+      <a href="#hero">Omkar<span>.K</span></a>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="nav-menu" role="navigation" aria-label="Main navigation">
+      <ul class="nav-links" role="menubar">
+        <li role="none"><a role="menuitem" href="#hero" class="active">Home</a></li>
+        <li role="none"><a role="menuitem" href="#about">About</a></li>
+        <li role="none"><a role="menuitem" href="#skills">Skills</a></li>
+        <li role="none"><a role="menuitem" href="#projects">Projects</a></li>
+        <li role="none"><a role="menuitem" href="#education">Education</a></li>
+        <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Theme Toggle & Mobile Hamburger -->
+    <div class="nav-actions">
+      <button id="theme-toggle" class="action-btn" aria-label="Toggle Light/Dark Theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Off-Canvas Menu -->
+  <div class="mobile-menu">
+    <ul class="mobile-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <span class="hero-tag">AI/ML Engineer & Developer</span>
+        <h1 class="hero-title">Hi, I'm <span class="highlight">Omkar Kaunsalye</span></h1>
+        <h2 class="hero-subtitle">I build <span id="typed"></span><span class="cursor">|</span></h2>
+        <p class="hero-description">
+          B.Tech AIML Engineering student passionate about training predictive models, analyzing data, and deploying smart full-stack solutions.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Let's Connect</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/omkar329" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/omkar-kaunsalye-2302363a4" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/it.s_omi.01" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="hero-img-box">
+        <div class="glow-ring"></div>
+        <div class="hero-img-wrapper">
+          <img src="https://omkarkaunsalye.netlify.app/assets/om.jpg" alt="Omkar Kaunsalye" class="hero-profile" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=300'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Intro</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-img-box">
+          <div class="about-glow"></div>
+          <img src="https://omkarkaunsalye.netlify.app/assets/moreshoware.jpg" alt="Omkar Kaunsalye Profile" class="about-img" onerror="this.src='https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=400'">
+        </div>
+        <div class="about-details">
+          <h3>Fusing Artificial Intelligence with Web Engineering</h3>
+          <p>
+            I’m a B.Tech AIML Engineering student at Deogiri College (DBATU University). My technology journey began with a Diploma in Computer Engineering, giving me a solid foundation in programming paradigms, logic building, and database management. 
+          </p>
+          <p>
+            Today, I specialize in implementing machine learning models, working with deep neural networks, and developing dynamic full-stack web applications. I enjoy converting complex data into actionable insights and deploying models into real-world, interactive interfaces.
+          </p>
+          
+          <div class="about-focus">
+            <h4>Core Areas of Focus</h4>
+            <ul class="focus-list">
+              <li><i class="fa-solid fa-circle-check"></i> ML Model Training, Tuning & Evaluation</li>
+              <li><i class="fa-solid fa-circle-check"></i> Data Science (Pandas, NumPy, Scikit-Learn)</li>
+              <li><i class="fa-solid fa-circle-check"></i> Full Stack Web Integration (React, Node.js, SQL)</li>
+              <li><i class="fa-solid fa-circle-check"></i> Deep Learning & Neural Network Experiments</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">Skills & Technologies</h2>
+        <div class="title-underline"></div>
+      </div>
+      
+      <div class="skills-grid">
+        
+        <!-- Skill 1 -->
+        <div class="skill-card" data-percent="88">
+          <div class="skill-icon-box python-glow">
+            <i class="fa-brands fa-python"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span class="skill-name">Python & Core Libraries</span>
+              <span class="skill-val">88%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+            <p class="skill-desc">Pandas, NumPy, Matplotlib for data processing and analysis.</p>
+          </div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="skill-card" data-percent="85">
+          <div class="skill-icon-box ml-glow">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span class="skill-name">Machine Learning</span>
+              <span class="skill-val">85%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+            <p class="skill-desc">Scikit-Learn, Regression, Decision Trees, Random Forest models.</p>
+          </div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="skill-card" data-percent="78">
+          <div class="skill-icon-box dl-glow">
+            <i class="fa-solid fa-network-wired"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span class="skill-name">Deep Learning</span>
+              <span class="skill-val">78%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+            <p class="skill-desc">Neural Networks, CNNs, image classification, transfer learning.</p>
+          </div>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="skill-card" data-percent="80">
+          <div class="skill-icon-box react-glow">
+            <i class="fa-brands fa-react"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span class="skill-name">React.js & Frontend</span>
+              <span class="skill-val">80%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+            <p class="skill-desc">Modern interactive web apps, modular architecture, responsive styling.</p>
+          </div>
+        </div>
+
+        <!-- Skill 5 -->
+        <div class="skill-card" data-percent="90">
+          <div class="skill-icon-box js-glow">
+            <i class="fa-brands fa-square-js"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span class="skill-name">JavaScript, HTML & CSS</span>
+              <span class="skill-val">90%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+            <p class="skill-desc">Sleek layouts, modern animations, interactive features, responsive grids.</p>
+          </div>
+        </div>
+
+        <!-- Skill 6 -->
+        <div class="skill-card" data-percent="72">
+          <div class="skill-icon-box java-glow">
+            <i class="fa-brands fa-java"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span class="skill-name">Java Programming</span>
+              <span class="skill-val">72%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+            <p class="skill-desc">Object-Oriented Programming (OOP) design, clean backend structure.</p>
+          </div>
+        </div>
+
+        <!-- Skill 7 -->
+        <div class="skill-card" data-percent="70">
+          <div class="skill-icon-box sql-glow">
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span class="skill-name">SQL Databases</span>
+              <span class="skill-val">70%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+            <p class="skill-desc">Database schema design, complex query writing, secure data storage.</p>
+          </div>
+        </div>
+
+        <!-- Skill 8 -->
+        <div class="skill-card" data-percent="75">
+          <div class="skill-icon-box node-glow">
+            <i class="fa-brands fa-node-js"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span class="skill-name">Node.js & Backend</span>
+              <span class="skill-val">75%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+            <p class="skill-desc">REST APIs, Express middleware, server integration for ML models.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Projects Showcase</h2>
+        <div class="title-underline"></div>
+      </div>
+      
+      <!-- Project Category Filters -->
+      <div class="projects-controls">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="ml">AI / ML</button>
+        <button class="filter-btn" data-filter="web">Web Apps</button>
+        <button class="filter-btn" data-filter="embedded">Embedded / IoT</button>
+      </div>
+
+      <div class="projects-grid">
+        
+        <!-- Project 1 -->
+        <div class="project-card" data-category="embedded ml">
+          <div class="project-img-wrapper">
+            <img src="https://omkarkaunsalye.netlify.app/assets/project1.jpg" alt="Sign Language to Words" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=400'">
+            <div class="project-category-tag">Embedded & ML</div>
+          </div>
+          <div class="project-content">
+            <h4>Sign Language to Words</h4>
+            <p>ESP32-based hardware system running a real-time gesture recognition ML pipeline that converts hand signs to spoken words.</p>
+            <div class="project-tech-tags">
+              <span>ESP32</span>
+              <span>Python</span>
+              <span>Scikit-Learn</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/omkar329" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> Source</a>
+              <a href="#" class="project-link outline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-category="web">
+          <div class="project-img-wrapper">
+            <img src="https://omkarkaunsalye.netlify.app/assets/project2.jpg" alt="Student Result Portal" onerror="this.src='https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&q=80&w=400'">
+            <div class="project-category-tag">Web Development</div>
+          </div>
+          <div class="project-content">
+            <h4>Student Result Portal</h4>
+            <p>A secure, role-based database portal designed for educational institutions. Facilitates result publication and quick grade queries.</p>
+            <div class="project-tech-tags">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>SQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/omkar329" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> Source</a>
+              <a href="#" class="project-link outline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-category="ml">
+          <div class="project-img-wrapper">
+            <img src="https://omkarkaunsalye.netlify.app/assets/project3.jpg" alt="ML Algorithms Implementation" onerror="this.src='https://images.unsplash.com/photo-1527474305487-b87b222841cc?auto=format&fit=crop&q=80&w=400'">
+            <div class="project-category-tag">Machine Learning</div>
+          </div>
+          <div class="project-content">
+            <h4>ML Algorithms Pipeline</h4>
+            <p>Jupyter-based model implementations of Decision Trees, Random Forests, Regression, and clustering on dataset benchmarks.</p>
+            <div class="project-tech-tags">
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Scikit-Learn</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/omkar329" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> Source</a>
+              <a href="#" class="project-link outline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card" data-category="web">
+          <div class="project-img-wrapper">
+            <img src="https://omkarkaunsalye.netlify.app/assets/project4.jpg" alt="Developer Portfolio" onerror="this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=400'">
+            <div class="project-category-tag">Web Development</div>
+          </div>
+          <div class="project-content">
+            <h4>Premium Interactive Portfolio</h4>
+            <p>An updated, responsive glassmorphic portfolio featuring custom keyframe animations and a neural nodes particle background.</p>
+            <div class="project-tech-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Vanilla JS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/omkar329" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> Source</a>
+              <a href="#" class="project-link outline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="education section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Milestones</span>
+        <h2 class="section-title">Education Timeline</h2>
+        <div class="title-underline"></div>
+      </div>
+      
+      <div class="timeline">
+        
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2024 — 2027</div>
+          <div class="timeline-content">
+            <h3>B.Tech in Artificial Intelligence & Machine Learning</h3>
+            <p class="institution">Deogiri College, DBATU University</p>
+            <p class="details">Deepening knowledge in advanced machine learning algorithms, deep learning neural networks, data mining, and database engineering.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2021 — 2024</div>
+          <div class="timeline-content">
+            <h3>Diploma in Computer Engineering</h3>
+            <p class="institution">Board of Technical Education</p>
+            <p class="details">Learned foundational concepts of computer architecture, operating systems, data structures, and procedural & OOP programming language paradigms.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Completed in 2021</div>
+          <div class="timeline-content">
+            <h3>Higher Secondary School Certificate (12th)</h3>
+            <p class="details">Focused on scientific disciplines, mathematics, and analytical problem-solving skills.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Connection</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="title-underline"></div>
+      </div>
+      
+      <div class="contact-wrapper">
+        <!-- Contact Info Cards -->
+        <div class="contact-info">
+          <div class="contact-card-item">
+            <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+            <div class="text-box">
+              <h3>Email Me</h3>
+              <a href="mailto:omkarkaunsalye038@gmail.com">omkarkaunsalye038@gmail.com</a>
+            </div>
+          </div>
+          
+          <div class="contact-card-item">
+            <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+            <div class="text-box">
+              <h3>Call Me</h3>
+              <a href="tel:+918767698056">+91 8767698056</a>
+            </div>
+          </div>
+
+          <div class="contact-card-item">
+            <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="text-box">
+              <h3>Location</h3>
+              <span>Chh. Sambhajinagar, Maharashtra, India</span>
+            </div>
+          </div>
+          
+          <div class="contact-socials-card">
+            <h3>Follow My Work</h3>
+            <div class="social-icons">
+              <a href="https://github.com/omkar329" target="_blank"><i class="fa-brands fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/omkar-kaunsalye-2302363a4" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://www.instagram.com/it.s_omi.01" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-box">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name">Name</label>
+                <input type="text" id="form-name" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email">Email</label>
+                <input type="email" id="form-email" placeholder="Your Email" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="form-subject">Subject</label>
+              <input type="text" id="form-subject" placeholder="Subject" required>
+            </div>
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn">
+              <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div class="form-feedback" id="formFeedback"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">Omkar<span>.K</span></div>
+        <p class="footer-tag">Building the future with data and intelligence.</p>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-divider"></div>
+        <p class="footer-copy">&copy; 2026 Omkar Kaunsalye. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Javascript -->
+  <script src="./script.js"></script>
+</body>
+</html>
